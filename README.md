@@ -12,7 +12,6 @@
 
 Install it with your preferred JavaScript package manager. It's named `@neondatabase/serverless` on npm and `@neon/serverless` on JSR. So, for example:
 
-```bash
 npm install @neondatabase/serverless
 ```
 
